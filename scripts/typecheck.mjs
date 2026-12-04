@@ -1,12 +1,13 @@
 import { readdirSync, statSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { homedir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
 function resolveBun() {
-  const candidates = [process.env.BUN_BIN, '/Users/yimijiu/.bun/bin/bun', 'bun'].filter(Boolean)
+  const candidates = [process.env.BUN_BIN, join(homedir(), '.bun', 'bin', 'bun'), 'bun'].filter(Boolean)
   for (const bin of candidates) {
     const check = spawnSync(bin, ['--version'], { encoding: 'utf8' })
     if (check.status === 0) return bin

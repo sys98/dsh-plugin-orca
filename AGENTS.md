@@ -5,10 +5,10 @@ DSH dual-face plugin (`dsh-plugin-orca-host`) that hosts headless `orcad` (auto-
 
 ## Runtime & Build Environment
 - Node: `v24.x` (supports native `--experimental-strip-types` and `node --test`).
-- Bundler: `bun` (`/Users/yimijiu/.bun/bin/bun` or `bun` in `PATH`) used by `scripts/build.mjs` to bundle:
+- Bundler: `bun` (`~/.bun/bin/bun` or `bun` in `PATH`) used by `scripts/build.mjs` to bundle:
   - `src/index.ts` -> `lib/index.js` (ESM for Node, keeping `@deepseek-ai/*` external)
   - `src/client/index.tsx` -> `lib/client.js` (DSH lazy CJS module wrapped in `window.__ModuleLoader__.load({ id: "dsh-plugin-orca-host", factory: (require) => { ... } })`, keeping `react`, `react/jsx-runtime`, `react-dom`, `@deepseek-ai/*` external)
-- DSH type declarations available locally at `/Volumes/ORICO/Tools/dsh/app/node_modules/@deepseek-ai/`.
+- DSH type declarations are provided by your local `@deepseek-ai/*` installation (optional peer packages at runtime).
 - Do NOT add external npm dependencies; use Node built-ins (`node:http`, `node:net`, `node:child_process`, `node:fs`, `node:path`, `node:os`, `node:url`, `node:crypto`) and DSH host/client peer packages only.
 
 ## Verification Commands

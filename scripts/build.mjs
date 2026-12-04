@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { homedir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -9,7 +10,7 @@ const libDir = join(root, 'lib')
 function resolveBun() {
   const candidates = [
     process.env.BUN_BIN,
-    '/Users/yimijiu/.bun/bin/bun',
+    join(homedir(), '.bun', 'bin', 'bun'),
     'bun'
   ].filter(Boolean)
   for (const bin of candidates) {

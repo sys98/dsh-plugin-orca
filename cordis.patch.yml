@@ -1,0 +1,10 @@
+- insert:
+    - id: orca-host
+      name: dsh-plugin-orca-host
+      config:
+        runtimeSource: auto
+        networkMode: lan
+        dataDir: '~/.dsh/plugin-data/orca-host'
+        port: 16768
+        autoStart: true
+        allowRelay: false

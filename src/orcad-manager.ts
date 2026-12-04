@@ -382,7 +382,7 @@ export class OrcadManager {
       runtime.orcadEntryPath, '--port', String(port), '--bind', bindHost,
       '--web-client-root', runtime.webClientRoot, '--json'
     ]
-    if (this.config.pairingAddress.trim()) args.push('--pairing-address', this.config.pairingAddress)
+    if (this.config.pairingAddress.trim()) args.push('--pairing-address', this.config.pairingAddress.trim())
     const child = (this.deps.spawn ?? spawn)(runtime.nodeExecutable, args, {
       env: buildScrubbedOrcaEnv(process.env, this.dataDir),
       stdio: ['ignore', 'pipe', 'pipe']

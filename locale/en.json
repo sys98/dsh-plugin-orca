@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "title": "Orca Workbench",
+    "description": "Host headless orcad inside DSH and embed the full Orca Web UI with projects, tasks, automations, and mobile pairing."
+  },
+  "panel": "Orca",
+  "status": {
+    "starting": "Starting Orca runtime...",
+    "running": "Orca Running",
+    "stopped": "Orca Stopped",
+    "error": "Orca Error"
+  },
+  "actions": {
+    "mobilePair": "Mobile Pairing",
+    "restart": "Restart",
+    "openExternal": "Open in Browser",
+    "retry": "Retry",
+    "close": "Close",
+    "copyLink": "Copy Pairing URL",
+    "copied": "Copied",
+    "refreshQr": "Refresh QR",
+    "useRelay": "Use Public Relay"
+  }
+}

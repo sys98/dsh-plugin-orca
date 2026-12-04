@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "title": "Orca 工作台",
+    "description": "在 DSH 中托管无头 orcad 并嵌入完整 Orca Web 界面（项目管理、任务、自动化与手机端配对）。"
+  },
+  "panel": "Orca 工作台",
+  "status": {
+    "starting": "正在启动 Orca 服务…",
+    "running": "Orca 运行中",
+    "stopped": "Orca 已停止",
+    "error": "Orca 启动失败"
+  },
+  "actions": {
+    "mobilePair": "手机扫码配对",
+    "restart": "重启服务",
+    "openExternal": "浏览器打开",
+    "retry": "重试",
+    "close": "关闭",
+    "copyLink": "复制配对链接",
+    "copied": "已复制",
+    "refreshQr": "刷新配对码",
+    "useRelay": "使用公网 Relay 中继"
+  }
+}
